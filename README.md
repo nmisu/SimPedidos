@@ -23,4 +23,4 @@ Al ser un proyecto puramente *frontend*, no requiere de instalaciones de depende
 
 1. Clona este repositorio en tu equipo local:
    ```bash
-   git clone [https://github.com/nmisu/Simulador-Pedidos-JS.git](https://github.com/nmisu/Simulador-Pedidos-JS.git)
+   git clone https://github.com/nmisu/SimPedidos.git
